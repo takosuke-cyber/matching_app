@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>BEST</h2>
+<ul>
+{% for n in best %}
+<li>{{ n }} <a href="/edit/{{ n }}">修正</a></li>
+{% endfor %}
+</ul>
+
+<h2>GOOD</h2>
+<ul>
+{% for n in good %}
+<li>{{ n }} <a href="/edit/{{ n }}">修正</a></li>
+{% endfor %}
+</ul>
+
+<a href="/">戻る</a>
+</body>
+</html>

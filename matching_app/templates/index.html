@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+{% if rating %}
+<h2>相手番号：{{ target }}</h2>
+<form method="post">
+<button name="score" value="2">〇</button>
+<button name="score" value="1">△</button>
+<button name="score" value="0">✕</button>
+</form>
+{% else %}
+<form method="post">
+<input name="number" placeholder="任意の数字">
+<button>開始</button>
+</form>
+<p style="color:red">{{ error }}</p>
+{% endif %}
+
+</body>
+</html>
